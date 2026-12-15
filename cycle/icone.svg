@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <!-- Icône de l'app (jalon 6) : goutte avec un trou de serrure.
+       Même dessin que le premier plan de l'icône adaptative Android. -->
+  <rect width="108" height="108" fill="#FBEFEF"/>
+  <path fill="#8C3B4A" fill-rule="evenodd"
+        d="M54,27 C54,27 34,51 34,62 A20,20 0 0 0 74,62 C74,51 54,27 54,27 Z
+           M50.03,63.5 A6,6 0 1 1 57.97,63.5 L59.5,74 L48.5,74 Z"/>
+</svg>

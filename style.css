@@ -1,0 +1,52 @@
+/* Site de kdtc.ca : aucune police ni ressource externe. */
+:root {
+  --encre: #2b1d20;
+  --discret: #6b5a5e;
+  --accent: #8c3b4a;
+  --fond: #fffafa;
+  --carte: #fbefef;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --encre: #f3e9ea;
+    --discret: #c4b3b6;
+    --accent: #e7a3b0;
+    --fond: #1d1617;
+    --carte: #2c2123;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--encre);
+  background: var(--fond);
+}
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 1rem; padding-top: 1.25rem; padding-bottom: 1.25rem;
+}
+.marque { font-weight: 600; color: var(--encre); text-decoration: none; }
+main { padding-bottom: 3rem; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 1rem 0; }
+h2 { font-size: 1.25rem; margin: 2.25rem 0 0.5rem; }
+a { color: var(--accent); }
+li { margin: 0.3rem 0; }
+code { font-size: 0.95em; }
+.carte {
+  display: flex; gap: 1rem; align-items: center;
+  padding: 1rem; border-radius: 16px; background: var(--carte);
+  color: var(--encre); text-decoration: none;
+}
+.carte img, .titre-app img { border-radius: 22%; flex: none; }
+.titre-app { display: flex; gap: 1.25rem; align-items: center; margin-top: 1rem; }
+.titre-app h1 { margin: 0; }
+.sous-titre { margin: 0.25rem 0 0; color: var(--discret); }
+.note { color: var(--discret); font-size: 0.95rem; }
+footer {
+  padding-top: 1.5rem; padding-bottom: 2rem;
+  color: var(--discret); font-size: 0.9rem;
+  border-top: 1px solid var(--carte);
+}
